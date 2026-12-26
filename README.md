@@ -19,7 +19,7 @@ I'm making this on my own and learning as I go. CutBold is still in development,
 
 ![Actual earlier internal editor build](assets/editor-alpha.png)
 
-*Screenshot from an earlier working Windows build, before the name change. The demo artwork was AI-generated.*
+*Screenshot from an earlier working Windows build, with the presented branding and sample filenames updated; layout and functionality are unchanged. The demo artwork was AI-generated.*
 
 The internal Windows alpha supports multi-track editing, offline captions with an installed speech model, and local Full HD MP4 export. Drag clips onto the timeline, create layers automatically, move and scale objects in the preview, and adjust transitions directly on the timeline.
 
