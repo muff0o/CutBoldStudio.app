@@ -59,7 +59,7 @@ An earlier validated internal Windows build passed 148 UI tests and 27 browser w
 
 ## Follow the development
 
-Watch the [latest Short](https://www.youtube.com/shorts/zzuCyrSb1WM), the [original teaser](https://youtu.be/oCMCIaGRRNo), or follow development on [X](https://x.com/OwnCutStudio).
+Watch the [latest Short](https://www.youtube.com/shorts/zzuCyrSb1WM), the [original teaser](https://youtu.be/oCMCIaGRRNo), or follow development on [X](https://x.com/CutBoldStudio).
 
 [Development overview](https://github.com/muff0o/CutBoldStudio.app/blob/development/DEVELOPMENT.md) | [Latest devlog](DEVLOG_2026-12-26.md) | [Development updates](CHANGELOG.md) | [Roadmap](ROADMAP.md) | [Share feedback](CONTRIBUTING.md)
 
