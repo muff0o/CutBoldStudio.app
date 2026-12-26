@@ -67,7 +67,7 @@ There is no public download yet. This repository is for following progress and s
 
 ## Support the project
 
-My current goal is **$150** for AI coding tools to help me develop and test the editor. You can [support CutBold on Ko-fi](https://ko-fi.com/reelshotstudio) or [star the project on GitHub](https://github.com/muff0o/CutBoldStudio.app).
+My current goal is **$150** for AI coding tools to help me develop and test the editor. You can [support CutBold on Ko-fi](https://ko-fi.com/cutboldstudio) or [star the project on GitHub](https://github.com/muff0o/CutBoldStudio.app).
 
 The source code is private for now. This repository is for development updates and feedback.
 
