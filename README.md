@@ -55,13 +55,13 @@ I'm testing local Whisper recognition in Polish and English, including custom vo
 
 ### Current status
 
-An earlier validated internal Windows build passed 148 UI tests and 27 browser workflow tests, followed by a real editing session. Since then I have simplified the workspace, improved safeguards for original footage and project files, and separated development workstreams. The editor is still being refined and tested; the current installer is not a public release. There is no public download or announced release date yet.
+The latest internal Windows build passed 942 automated tests across the Rust workspace, desktop backend, variable-frame-rate integrations and UI. In a real 640 × 360 desktop preview on my development PC, reverse playback improved from 2.00 to 60.00 fps with 1080p footage, and from 1.17 to 59.83 fps with 4K footage. Source Monitor, freeze and flip, reverse, range export and the audio mixer have also been tested in the packaged app. Automatic quality, proxy preparation, transitions and wider hardware validation still need work. There is no public download or announced release date yet.
 
 ## Follow the development
 
 Watch the [latest Short](https://www.youtube.com/shorts/zzuCyrSb1WM), the [original teaser](https://youtu.be/oCMCIaGRRNo), or follow development on [X](https://x.com/CutBoldStudio).
 
-[Development overview](https://github.com/muff0o/CutBoldStudio.app/blob/development/DEVELOPMENT.md) | [Latest devlog](DEVLOG_2026-12-26.md) | [Development updates](CHANGELOG.md) | [Roadmap](ROADMAP.md) | [Share feedback](CONTRIBUTING.md)
+[Development overview](https://github.com/muff0o/CutBoldStudio.app/blob/development/DEVELOPMENT.md) | [Latest devlog](DEVLOG_2026-12-27.md) | [Development updates](CHANGELOG.md) | [Roadmap](ROADMAP.md) | [Share feedback](CONTRIBUTING.md)
 
 There is no public download yet. This repository is for following progress and sharing ideas.
 
