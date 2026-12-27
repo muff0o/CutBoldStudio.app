@@ -2,9 +2,18 @@
 
 These notes describe progress in internal alpha builds, not public releases.
 
+## 27 December 2026
+
+[Read the latest development update](DEVLOG_2026-12-27.md).
+
+- Improved reverse playback: 60.00 fps with HD input and 59.83 fps with 4K input, measured on a 640 × 360 desktop preview on the development PC.
+- Validated Source Monitor, Freeze/Flip, Reverse, range export, linked editing, audio mixer and the local Brand Kit foundation in an internal Windows build.
+- Tested scrolling through 500 media posters and cancelling a pending poster when its material is removed.
+- Passed 942 automated tests. Automatic quality, proxy preparation, transition smoothness and wider hardware checks remain in progress.
+
 ## 26 December 2026
 
-[Read the latest development update](DEVLOG_2026-12-26.md).
+[Read the development update](DEVLOG_2026-12-26.md).
 
 - Validated a new internal Windows build with actual editing, project recovery, animations, effects, audio, subtitles and Full HD MP4 export.
 - Improved recovery guards, export overwrite protection, linked editing, playback and keyframe continuity.
