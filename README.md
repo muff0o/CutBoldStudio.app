@@ -7,6 +7,12 @@
 <p align="center">Windows | Built with Rust | Offline-first | In development</p>
 <p align="center"><a href="https://cutboldstudio.pages.dev/">Official website & interactive preview</a></p>
 
+## Want to test CutBold Studio?
+
+I'm preparing **closed alpha sign-ups for Windows**. I'd love feedback from first-time editors and experienced creators. Where did you get stuck? What would make your next edit easier?
+
+I'll post the application link here and on the [official website](https://cutboldstudio.pages.dev/) when sign-ups open. Selected testers will receive an invitation by email. Please keep personal details out of GitHub issues.
+
 ## Why I'm building CutBold
 
 I'm not a programmer. I'm building my own video editor because I want to make something I'd actually enjoy using.
@@ -61,7 +67,7 @@ The latest internal Windows build passed 942 automated tests across the Rust wor
 
 Watch the [latest Short](https://www.youtube.com/shorts/zzuCyrSb1WM), the [original teaser](https://youtu.be/oCMCIaGRRNo), or follow development on [X](https://x.com/CutBoldStudio).
 
-[Development overview](https://github.com/muff0o/CutBoldStudio.app/blob/development/DEVELOPMENT.md) | [Latest devlog](DEVLOG_2026-12-27.md) | [Development updates](CHANGELOG.md) | [Roadmap](ROADMAP.md) | [Share feedback](CONTRIBUTING.md)
+[Development overview](https://github.com/muff0o/CutBoldStudio.app/blob/development/DEVELOPMENT.md) | [Latest devlog](DEVLOG_2026-12-29.md) | [Development updates](CHANGELOG.md) | [Roadmap](ROADMAP.md) | [Share feedback](CONTRIBUTING.md)
 
 There is no public download yet. This repository is for following progress and sharing ideas.
 

@@ -2,9 +2,17 @@
 
 These notes describe progress in internal alpha builds, not public releases.
 
+## 29 December 2026
+
+[Editing the trailer and preparing for closed alpha testing](DEVLOG_2026-12-29.md)
+
+- Tested an edit with real screen recordings and a 1440p60 export.
+- Fixed a rounding error that could prevent placing the last frame of a video.
+- Added a frame counter and simpler mixer controls for the next internal build.
+
 ## 27 December 2026
 
-[Read the latest development update](DEVLOG_2026-12-27.md).
+[Read the 27 December update](DEVLOG_2026-12-27.md).
 
 - Improved reverse playback: 60.00 fps with HD input and 59.83 fps with 4K input, measured on a 640 × 360 desktop preview on the development PC.
 - Validated Source Monitor, Freeze/Flip, Reverse, range export, linked editing, audio mixer and the local Brand Kit foundation in an internal Windows build.
