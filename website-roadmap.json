@@ -125,6 +125,16 @@
             "en": "Double-click to edit a title, try cinematic text reveals and an editable frame counter, drag source trim handles, and adjust mixer controls more easily. These improvements are in the development candidate and are awaiting wider testing in the next Windows build.",
             "pl": "Edycja tytułów dwuklikiem, kinowe animacje tekstu, edytowalny licznik klatek, przeciągane uchwyty przycinania źródła i wygodniejszy mikser. Te usprawnienia są już w kodzie i czekają na szersze testy w kolejnym wydaniu na Windows."
           }
+        },
+        {
+          "title": {
+            "en": "Smart Reframe (prototype)",
+            "pl": "Smart Reframe (prototyp)"
+          },
+          "body": {
+            "en": "A separate, local experiment that follows a selected region and creates vertical framing. Demonstrated on procedural test footage; not yet integrated into the editor.",
+            "pl": "Osobny, lokalny eksperyment śledzący wybrany obszar i tworzący pionowy kadr. Pokazany na materiale testowym; nie jest jeszcze częścią edytora."
+          }
         }
       ]
     },

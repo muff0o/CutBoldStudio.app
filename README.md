@@ -1,17 +1,21 @@
 <p align="center">
-  <img src="assets/reelshot-mark.png" width="100" alt="CutBold Studio logo">
+  <img src="assets/cutbold-mark.png" width="100" alt="CutBold Studio logo">
 </p>
 
 <h1 align="center">CutBold Studio</h1>
 <p align="center">Edit on your terms.</p>
-<p align="center">Windows | Built with Rust | Offline-first | In development</p>
+<p align="center">Offline video editor for Windows | In development</p>
 <p align="center"><a href="https://cutboldstudio.pages.dev/">Official website & interactive preview</a></p>
 
 ## Want to test CutBold Studio?
 
-**Alpha sign-ups for Windows are open.** I'd love feedback from first-time editors and experienced creators. Where did you get stuck? What would make your next edit easier?
+**Want to try the Windows Alpha?** Check the current application status on the official website. I'd love feedback from first-time editors and experienced creators.
 
-[Apply for Alpha access on the official website](https://cutboldstudio.pages.dev/#join-alpha). Selected testers will receive a download link and access key by email. The free 72-hour test period starts with the first activation and may be extended. Applying does not guarantee an invitation; the editor is not yet available for public download. Please keep personal details out of GitHub issues.
+[Apply for Windows Alpha testing on the official website](https://cutboldstudio.pages.dev/#join-alpha). Invitations are sent in small batches when the build is ready, with no fixed invitation date. Selected testers will receive a download link and access key by email. The free 72-hour test period starts with the first activation and may be extended. Applying does not guarantee an invitation; the editor is not yet available for public download. Please keep personal details out of GitHub issues.
+
+## Edit offline. Keep control.
+
+Your footage stays on your Windows PC. Cut, mix and add animated text without uploading video files to a server. Local editing in the internal Alpha does not require a mandatory account or subscription. CutBold uses a Rust-powered engine; wider hardware and stability testing is still in progress.
 
 ## Why I'm building CutBold
 
@@ -21,15 +25,25 @@ I'm tired of subscriptions. I want users to have an editor of their own, learn i
 
 I'm making this on my own and learning as I go. CutBold is still in development, but I'm taking it seriously.
 
-## A look at an earlier internal build
+## Real progress, not promises
+
+- **942 automated checks passed** in an earlier internal Windows build across Rust, desktop backend, integration and UI checks.
+- **4K source reverse preview: 1.17 → 59.83 fps.** Measured on the development PC in a 640 × 360 preview, not full-resolution 4K playback or export; hardware and project dependent.
+- **Smart Edit:** review proposed changes before applying them. In the demonstrated five-clip colour-look batch, one undo restores the previous look.
+
+[Read the measurement and development notes](DEVLOG_2026-12-27.md).
+
+## In Alpha (internal) — a look at an earlier build
 
 ![Actual earlier internal editor build](assets/editor-alpha.png)
 
 *Screenshot from an earlier working Windows build, with the presented branding and sample filenames updated; layout and functionality are unchanged. The demo artwork was AI-generated.*
 
-The internal Windows alpha supports multi-track editing, offline captions with an installed speech model, and local Full HD MP4 export. Drag clips onto the timeline, create layers automatically, move and scale objects in the preview, and adjust transitions directly on the timeline.
+The internal Windows alpha supports multi-track editing, local Full HD MP4 export, and initial offline caption functionality with an installed speech model under ongoing validation. Drag clips onto the timeline, create layers automatically, move and scale objects in the preview, and adjust transitions directly on the timeline.
 
 ### Smart Edit
+
+**In Alpha (internal)**
 
 ![Smart Edit showing the proposed changes before applying them](assets/smart-plan.png)
 
@@ -41,6 +55,8 @@ The internal Windows alpha supports multi-track editing, offline captions with a
 
 ### Color and transitions
 
+**In Alpha (internal)**
+
 ![Original racing scene beside the Mono Contrast render](assets/color-proof.png)
 
 *The same frame before and after Mono Contrast.*
@@ -51,15 +67,15 @@ The internal Windows alpha supports multi-track editing, offline captions with a
 
 The source artwork was generated with AI. The color treatment and transition were rendered in CutBold.
 
-### Smart Reframe (prototype)
+### Prototype / Lab — Smart Reframe
 
 I'm experimenting with local, motion-based framing of a user-selected region for vertical videos. [Watch the prototype demonstration on X](https://x.com/i/status/2136489010168013030). This is a separate prototype using procedural test footage, not yet integrated into the editor.
 
-### Automatic captions (in progress)
+### Testing / Lab — Automatic captions
 
 I'm testing local Whisper recognition in Polish and English, including custom vocabulary, word timing and captions that follow the edited timeline. The language model runs on the user's computer. Quality and workflow validation are still in progress.
 
-### Current status
+### Current status and planned work
 
 An earlier internal Windows build passed 942 automated test checks across the Rust workspace, desktop backend, variable-frame-rate integrations and UI. In a real 640 × 360 desktop preview on my development PC, reverse playback improved from 2.00 to 60.00 fps with 1080p footage, and from 1.17 to 59.83 fps with 4K footage. Source Monitor, freeze and flip, reverse, range export and the audio mixer have also been tested in the packaged app. Automatic quality, proxy preparation, transitions and wider hardware validation still need work. There is no public download or announced release date yet. The QA07 recording build passed a native smoke test and 1440p60 export. New title editing, cinematic text animations, frame counting and easier trimming and mixer controls are in development and still require validation in the next native build.
 
@@ -71,14 +87,14 @@ Watch the [CutBold Studio YouTube channel](https://www.youtube.com/@CutBoldStudi
 
 There is no public download yet. This repository is for following progress and sharing ideas.
 
-## Support the project
+## Fund the Windows build
 
-My current goal is **$150** for AI coding tools to help me develop and test the editor. You can [support CutBold on Ko-fi](https://ko-fi.com/cutboldstudio) or [star the project on GitHub](https://github.com/muff0o/CutBoldStudio.app).
+CutBold Studio is built independently. Optional support helps with development tooling, testing and preparing the Windows Alpha. Support is voluntary; local editing in Alpha is not paywalled. [Support on Ko-fi](https://ko-fi.com/cutboldstudio), [follow on Patreon](https://patreon.com/CutBoldStudio) or [star the project](https://github.com/muff0o/CutBoldStudio.app). [Funding & transparency](DEVLOG_2026-12-29.md#funding--transparency).
 
 The source code is private for now. This repository is for development updates and feedback.
 
 ## Contact
 
-reelshotstudio.app@gmail.com
+Contact [@CutBoldStudio on X](https://x.com/CutBoldStudio). For feedback, use [GitHub Issues](https://github.com/muff0o/CutBoldStudio.app/issues) and please keep personal information private.
 
 Copyright 2026 CutBold Studio. All rights reserved.
