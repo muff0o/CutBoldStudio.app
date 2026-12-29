@@ -9,9 +9,9 @@
 
 ## Want to test CutBold Studio?
 
-I'm preparing **closed alpha sign-ups for Windows**. I'd love feedback from first-time editors and experienced creators. Where did you get stuck? What would make your next edit easier?
+**Alpha sign-ups for Windows are open.** I'd love feedback from first-time editors and experienced creators. Where did you get stuck? What would make your next edit easier?
 
-I'll post the application link here and on the [official website](https://cutboldstudio.pages.dev/) when sign-ups open. Selected testers will receive an invitation by email. Please keep personal details out of GitHub issues.
+[Apply for Alpha access on the official website](https://cutboldstudio.pages.dev/#join-alpha). Selected testers will receive a download link and access key by email. The free 72-hour test period starts with the first activation and may be extended. Applying does not guarantee an invitation; the editor is not yet available for public download. Please keep personal details out of GitHub issues.
 
 ## Why I'm building CutBold
 
@@ -61,11 +61,11 @@ I'm testing local Whisper recognition in Polish and English, including custom vo
 
 ### Current status
 
-The latest internal Windows build passed 942 automated tests across the Rust workspace, desktop backend, variable-frame-rate integrations and UI. In a real 640 × 360 desktop preview on my development PC, reverse playback improved from 2.00 to 60.00 fps with 1080p footage, and from 1.17 to 59.83 fps with 4K footage. Source Monitor, freeze and flip, reverse, range export and the audio mixer have also been tested in the packaged app. Automatic quality, proxy preparation, transitions and wider hardware validation still need work. There is no public download or announced release date yet.
+An earlier internal Windows build passed 942 automated test checks across the Rust workspace, desktop backend, variable-frame-rate integrations and UI. In a real 640 × 360 desktop preview on my development PC, reverse playback improved from 2.00 to 60.00 fps with 1080p footage, and from 1.17 to 59.83 fps with 4K footage. Source Monitor, freeze and flip, reverse, range export and the audio mixer have also been tested in the packaged app. Automatic quality, proxy preparation, transitions and wider hardware validation still need work. There is no public download or announced release date yet. The QA07 recording build passed a native smoke test and 1440p60 export. New title editing, cinematic text animations, frame counting and easier trimming and mixer controls are in development and still require validation in the next native build.
 
 ## Follow the development
 
-Watch the [latest Short](https://www.youtube.com/shorts/zzuCyrSb1WM), the [original teaser](https://youtu.be/oCMCIaGRRNo), or follow development on [X](https://x.com/CutBoldStudio).
+Watch the [CutBold Studio YouTube channel](https://www.youtube.com/@CutBoldStudio), follow development on [X](https://x.com/CutBoldStudio), or explore the [new website](https://cutboldstudio.pages.dev/).
 
 [Development overview](https://github.com/muff0o/CutBoldStudio.app/blob/development/DEVELOPMENT.md) | [Latest devlog](DEVLOG_2026-12-29.md) | [Development updates](CHANGELOG.md) | [Roadmap](ROADMAP.md) | [Share feedback](CONTRIBUTING.md)
 
