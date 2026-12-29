@@ -128,6 +128,16 @@
         },
         {
           "title": {
+            "en": "Smart Edit (prototype)",
+            "pl": "Smart Edit (prototyp)"
+          },
+          "body": {
+            "en": "An early, limited and unverified prototype. We are developing useful editing actions, editable plans and reliable undo. It is not a finished Alpha feature.",
+            "pl": "Wczesny, ograniczony i niezweryfikowany prototyp. Rozwijamy przydatne operacje montażowe, edytowalne plany i niezawodne cofanie zmian. To nie jest gotowa funkcja Alpha."
+          }
+        },
+        {
+          "title": {
             "en": "Smart Reframe (prototype)",
             "pl": "Smart Reframe (prototyp)"
           },
