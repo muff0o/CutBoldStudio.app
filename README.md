@@ -7,11 +7,19 @@
 <p align="center">Offline video editor for Windows | In development</p>
 <p align="center"><a href="https://cutboldstudio.pages.dev/">Official website & interactive preview</a></p>
 
-## Want to test CutBold Studio?
+## Alpha sign-ups are now open!
 
-**Want to try the Windows Alpha?** Check the current application status on the official website. I'd love feedback from first-time editors and experienced creators.
+**One second. 60 frames. Your rules.** Meet CutBold Studio in the official Alpha trailer.
 
-[Apply for Windows Alpha testing on the official website](https://cutboldstudio.pages.dev/#join-alpha). Invitations are sent in small batches when the build is ready, with no fixed invitation date. Selected testers will receive a download link and access key by email. The free 72-hour test period starts with the first activation and may be extended. Applying does not guarantee an invitation; the editor is not yet available for public download. Please keep personal details out of GitHub issues.
+[![Watch the official CutBold Studio Alpha trailer](https://i.ytimg.com/vi/p4iV-BkP3B8/hqdefault.jpg)](https://www.youtube.com/watch?v=p4iV-BkP3B8)
+
+[Watch the trailer on YouTube](https://www.youtube.com/watch?v=p4iV-BkP3B8) · **[Apply for free Windows Alpha testing](https://cutboldstudio.pages.dev/#join-alpha)**
+
+I'm inviting first-time editors and experienced creators to help test CutBold Studio. Your feedback, bug reports and feature ideas will help shape the editor. I'm aiming for the end of January 2027, but this is a target, not a confirmed release date.
+
+Invitations will be sent in small batches when the build is ready. Selected testers will receive a download link and access key by email. The free 72-hour test period starts with the first activation and may be extended. Applying does not guarantee an invitation; the editor is not yet available for public download. Please keep personal details out of GitHub issues.
+
+[Read the announcement on Patreon](https://www.patreon.com/CutBoldStudio/posts/alpha-sign-ups-179775880).
 
 ## Edit offline. Keep control.
 
