@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "updated": "2026-12-29",
+  "stages": [
+    {
+      "status": "done",
+      "title": {
+        "en": "What already works in Alpha",
+        "pl": "Co już działa w wersji Alpha"
+      },
+      "summary": {
+        "en": "The Windows editor is working and has been tested internally. Its built-in creative tools are also in the current catalogue.",
+        "pl": "Edytor na Windows już działa i przeszedł wewnętrzne testy. W obecnym katalogu znajdują się też wbudowane narzędzia kreatywne."
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Timeline & precision",
+            "pl": "Oś czasu i precyzja"
+          },
+          "body": {
+            "en": "Work with multiple layers, cut and trim clips precisely, close gaps automatically, adjust joins between clips or choose another part of a clip without changing its length. Link audio and video, select several clips, undo changes, lock, mute, hide and reorder layers.",
+            "pl": "Montuj na wielu warstwach, precyzyjnie tnij i przycinaj klipy, automatycznie zamykaj luki, reguluj połączenia między klipami lub wybieraj inny fragment bez zmiany długości klipu. Łącz obraz z dźwiękiem, zaznaczaj wiele klipów, cofaj zmiany, blokuj, wyciszaj, ukrywaj i zmieniaj kolejność warstw."
+          }
+        },
+        {
+          "title": {
+            "en": "Preview and choose footage",
+            "pl": "Podgląd i wybór fragmentu"
+          },
+          "body": {
+            "en": "Preview footage and choose exactly the part to add, insert or replace on the timeline. Reverse clips, change their speed, freeze a frame or flip the image without altering the original file. Import PNG and JPEG images.",
+            "pl": "Podejrzyj materiał i wybierz dokładnie fragment, który chcesz dodać, wstawić lub zastąpić na osi czasu. Odwracaj klipy, zmieniaj tempo, zatrzymuj obraz lub odbijaj go bez zmieniania pliku źródłowego. Importuj PNG i JPEG."
+          }
+        },
+        {
+          "title": {
+            "en": "Audio & export",
+            "pl": "Dźwięk i eksport"
+          },
+          "body": {
+            "en": "Adjust volume and stereo balance for each layer, mute or listen to individual tracks, and see when audio is too loud. Keep voices natural when changing speed. Export the whole film or a chosen section, and save and reopen local projects.",
+            "pl": "Reguluj głośność i balans dźwięku każdej warstwy, wyciszaj lub odsłuchuj pojedyncze ścieżki i sprawdzaj, czy dźwięk nie jest za głośny. Zachowuj naturalne brzmienie głosu przy zmianie tempa. Eksportuj cały film lub wybrany fragment, zapisuj i otwieraj projekty lokalnie."
+          }
+        },
+        {
+          "title": {
+            "en": "Creative catalogue",
+            "pl": "Katalog kreatywny"
+          },
+          "body": {
+            "en": "The catalogue contains 38 font families, 15 caption styles, 20 gallery presets, 12 editing transitions and 22 export presets. Individual tools are still being checked. The foundation for brand profiles is ready, but the complete editor is not.",
+            "pl": "Katalog zawiera 38 rodzin fontów, 15 stylów napisów, 20 gotowych ustawień galerii, 12 przejść montażowych i 22 ustawienia eksportu. Poszczególne narzędzia nadal sprawdzamy. Mamy fundament dla profili marki, ale nie pełny edytor."
+          }
+        },
+        {
+          "title": {
+            "en": "Windows & privacy",
+            "pl": "Windows i prywatność"
+          },
+          "body": {
+            "en": "Edit offline on Windows with a Rust-powered engine. No mandatory account, and no need to upload your footage.",
+            "pl": "Montuj offline na Windows z silnikiem napisanym w Rust. Bez obowiązkowego konta i wysyłania nagrań do chmury."
+          }
+        }
+      ]
+    },
+    {
+      "status": "working",
+      "title": {
+        "en": "Prepare Alpha for testing",
+        "pl": "Przygotowanie wersji Alpha do testów"
+      },
+      "summary": {
+        "en": "We are making the editor more dependable and easier to use before inviting the first creators.",
+        "pl": "Przed zaproszeniem pierwszych twórców dopracowujemy niezawodność i wygodę montażu."
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Reliability & playback",
+            "pl": "Niezawodność i odtwarzanie"
+          },
+          "body": {
+            "en": "Safer saving, recovery, reconnecting files and export. Smoother scrubbing, playback and transitions with large clips, including automatic lighter preview copies (proxies). Faster background analysis that can be cancelled, better handling of mixed media and long projects, and improved audio synchronisation.",
+            "pl": "Bezpieczniejszy zapis, odzyskiwanie, ponowne łączenie plików i eksport. Płynniejsze przewijanie, odtwarzanie i przejścia przy ciężkich plikach, także dzięki automatycznym lżejszym kopiom podglądu (proxy). Szybsza analiza w tle z możliwością anulowania, lepsza obsługa różnych mediów, długich projektów i synchronizacji dźwięku."
+          }
+        },
+        {
+          "title": {
+            "en": "Clip and timeline refinements",
+            "pl": "Dopracowanie klipów i osi czasu"
+          },
+          "body": {
+            "en": "Set how long each effect lasts independently, move animation keyframes directly and control how quickly effects change. Copy only selected clip settings, save colour looks, and replace footage without losing edits or links. Remove sections while keeping control of the rest of the timeline.",
+            "pl": "Ustawiaj długość każdego efektu niezależnie, przesuwaj klatki kluczowe animacji i kontroluj tempo zmian właściwości efektu. Kopiuj wybrane ustawienia klipów, zapisuj style kolorów i zamieniaj nagrania bez utraty montażu lub powiązań. Usuwaj fragmenty bez utraty kontroli nad resztą osi."
+          }
+        },
+        {
+          "title": {
+            "en": "Audio & local captions",
+            "pl": "Dźwięk i lokalne napisy"
+          },
+          "body": {
+            "en": "Listen to audio and see its waveform before adding it. Preview and remove silence accurately, smooth the joins between audio clips, and improve loudness, background and motion analysis. Refine captions created locally with Whisper (model needed), word recognition, personal vocabulary, Polish and English timing, and SRT/VTT subtitle files.",
+            "pl": "Odsłuchuj dźwięk i oglądaj jego przebieg przed dodaniem. Podejrzyj i precyzyjnie usuń ciszę, płynnie łącz fragmenty dźwięku oraz usprawnij analizę głośności, tła i ruchu. Dopracowujemy napisy tworzone lokalnie z Whisper (wymaga modelu), rozpoznawanie słów, własne słownictwo, synchronizację polskich i angielskich napisów oraz obsługę plików SRT/VTT."
+          }
+        },
+        {
+          "title": {
+            "en": "Brand Kit & testing",
+            "pl": "Profile marki i testy"
+          },
+          "body": {
+            "en": "Create, import and export brand profiles, and choose their fonts and caption styles explicitly. Test installation, updates and editing on Windows 10 and 11, different hardware and with a small group of creators.",
+            "pl": "Twórz, importuj i eksportuj profile marki oraz świadomie wybieraj ich fonty i style napisów. Testujemy instalację, aktualizacje i montaż na Windows 10 i 11, różnych konfiguracjach sprzętu, a później zaprosimy małą grupę twórców."
+          }
+        },
+        {
+          "title": {
+            "en": "Titles, animation and easier controls",
+            "pl": "Tytuły, animacje i wygodniejsze sterowanie"
+          },
+          "body": {
+            "en": "Double-click to edit a title, try cinematic text reveals and an editable frame counter, drag source trim handles, and adjust mixer controls more easily. These improvements are in the development candidate and are awaiting wider testing in the next Windows build.",
+            "pl": "Edycja tytułów dwuklikiem, kinowe animacje tekstu, edytowalny licznik klatek, przeciągane uchwyty przycinania źródła i wygodniejszy mikser. Te usprawnienia są już w kodzie i czekają na szersze testy w kolejnym wydaniu na Windows."
+          }
+        }
+      ]
+    },
+    {
+      "status": "planned",
+      "title": {
+        "en": "Beta development",
+        "pl": "Rozwój Beta"
+      },
+      "summary": {
+        "en": "A broader set of tools for more ambitious edits. These are goals, not fixed release promises.",
+        "pl": "Szerszy zestaw narzędzi do bardziej wymagającego montażu. To cele rozwoju, a nie obiecany zakres konkretnego wydania."
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Editing & media",
+            "pl": "Montaż i media"
+          },
+          "body": {
+            "en": "Faster keyboard editing, markers and timecodes, better media organisation, flexible screen formats and versions of a project. Move projects between computers; check exports and export individual audio or still images.",
+            "pl": "Szybszy montaż klawiaturą, znaczniki i kod czasowy, lepsza organizacja mediów, elastyczne proporcje obrazu i warianty projektu. Przenoś projekty między komputerami, sprawdzaj eksport i zapisuj sam dźwięk lub pojedyncze obrazy."
+          }
+        },
+        {
+          "title": {
+            "en": "Audio & captions",
+            "pl": "Dźwięk i napisy"
+          },
+          "body": {
+            "en": "Record voiceovers, reduce hiss and background noise, improve the mix and audio fades. Create and animate captions word by word, edit styles, browse and adjust fonts, and improve Polish and English transcription.",
+            "pl": "Nagrywaj głos, ograniczaj szumy i syczące dźwięki, dopracowuj miks i płynne łączenie dźwięku. Twórz i animuj napisy słowo po słowie, edytuj style, przeglądaj i dostosowuj fonty. Rozwijamy rozpoznawanie polskiej i angielskiej mowy."
+          }
+        },
+        {
+          "title": {
+            "en": "Colour & effects",
+            "pl": "Kolor i efekty"
+          },
+          "body": {
+            "en": "Fine-tune individual colours and brightness with colour curves, use image measurements and a white-balance eyedropper, adjust several clips together, and choose more colour looks and LUTs. Create rectangular, oval and custom masks, soften or reverse their edges, animate or track them, and choose from more effects and transitions.",
+            "pl": "Precyzyjnie ustawiaj poszczególne kolory i jasność za pomocą krzywych, korzystaj z mierników obrazu i pipety balansu bieli, zmieniaj wygląd wielu klipów naraz oraz wybieraj więcej stylów kolorów i LUT-ów. Twórz prostokątne, owalne i dowolne maski, zmiękczaj lub odwracaj ich krawędzie, animuj je lub śledź oraz wybieraj więcej efektów i przejść."
+          }
+        },
+        {
+          "title": {
+            "en": "Motion, graphics & library",
+            "pl": "Animacje, grafika i biblioteka"
+          },
+          "body": {
+            "en": "Animate entrances, exits, reveal, typewriter effects and bouncy motion; create editable titles, motion blur, real animated previews, safe reusable packs, local templates, original fonts and brand profiles. Track moving subjects, recover tracking when they are hidden or reselect them; attach text, logos or masks, automatically reframe, stabilise and add 2.5D depth, perspective and parallax.",
+            "pl": "Animuj wejścia i wyjścia, stopniowe odsłanianie, pisanie tekstu litera po literze i sprężysty ruch; twórz edytowalne tytuły, rozmycie ruchu, animowane podglądy, bezpieczne pakiety, lokalne szablony, autorskie fonty i profile marki. Śledź poruszające się obiekty, odzyskuj śledzenie po ich zasłonięciu lub wybieraj je ponownie; przypinaj tekst, logo lub maski, automatycznie dopasowuj kadry, stabilizuj i dodawaj głębię 2,5D, perspektywę i paralaksę."
+          }
+        }
+      ]
+    },
+    {
+      "status": "planned",
+      "title": {
+        "en": "Windows release readiness",
+        "pl": "Przygotowania do premiery na Windows"
+      },
+      "summary": {
+        "en": "Prepare a reliable Windows release based on real feedback and thorough testing.",
+        "pl": "Przygotowujemy solidne wydanie na Windows na podstawie opinii użytkowników i dokładnych testów."
+      },
+      "items": [
+        {
+          "title": {
+            "en": "Performance & compatibility",
+            "pl": "Wydajność i zgodność"
+          },
+          "body": {
+            "en": "Smooth editing of 4K footage, different frame rates and long projects. Check different graphics cards, audio devices and Windows 10/11 computers.",
+            "pl": "Płynny montaż materiału 4K, nagrań o różnej liczbie klatek i długich projektów. Sprawdzanie różnych kart graficznych, urządzeń audio i komputerów z Windows 10/11."
+          }
+        },
+        {
+          "title": {
+            "en": "Workspace & accessibility",
+            "pl": "Obszar roboczy i dostępność"
+          },
+          "body": {
+            "en": "A comfortable, flexible workspace that is easy to learn and responsive to use. Improve accessibility based on creator feedback.",
+            "pl": "Wygodny, elastyczny obszar roboczy, którego łatwo się nauczyć i który sprawnie reaguje. Poprawa dostępności i obsługi na podstawie opinii twórców."
+          }
+        },
+        {
+          "title": {
+            "en": "Release & support",
+            "pl": "Wydanie i wsparcie"
+          },
+          "body": {
+            "en": "Check installation, updates, export, saving and recovery thoroughly before opening the editor to a wider audience.",
+            "pl": "Dokładnie sprawdzamy instalację, aktualizacje, eksport, zapis i odzyskiwanie projektów przed udostępnieniem edytora szerszej grupie."
+          }
+        }
+      ]
+    },
+    {
+      "status": "planned",
+      "title": {
+        "en": "Beyond Windows",
+        "pl": "Dalsze kierunki"
+      },
+      "summary": {
+        "en": "Ideas for the future, evaluated separately without promised dates.",
+        "pl": "Pomysły na przyszłość, które będziemy oceniać osobno, bez obiecywania terminów."
+      },
+      "items": [
+        {
+          "title": {
+            "en": "More platforms",
+            "pl": "Więcej platform"
+          },
+          "body": {
+            "en": "Linux, Android and iOS, plus optional online features. The core editor will not require them for offline editing.",
+            "pl": "Linux, Android i iOS oraz opcjonalne dodatki online. Nie będą potrzebne do podstawowego montażu offline."
+          }
+        },
+        {
+          "title": {
+            "en": "Advanced creative tools",
+            "pl": "Zaawansowane narzędzia kreatywne"
+          },
+          "body": {
+            "en": "Explore smooth slow motion, separating people and objects from the background, combining several clips into one, editing footage from several cameras, editing from the text of a recording and more advanced 3D tools. Each idea must prove useful and reliable before it is added.",
+            "pl": "Rozważamy płynne zwalnianie nagrań, oddzielanie osób i obiektów od tła, łączenie kilku klipów w jedną całość, montaż nagrań z wielu kamer, montaż na podstawie tekstu z nagrania i bardziej zaawansowane narzędzia 3D. Każdy pomysł musi się sprawdzić, zanim go dodamy."
+          }
+        }
+      ]
+    }
+  ],
+  "note": {
+    "en": "Alpha applications are open. The editor is not yet available for public download. Planned features and release scope depend on testing; dates are not fixed.",
+    "pl": "Zapisy do Alpha są otwarte. Edytor nie jest jeszcze dostępny do publicznego pobrania. Planowane funkcje i zakres wydania zależą od testów; nie obiecujemy sztywnych dat."
+  }
+}
