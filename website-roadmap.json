@@ -259,7 +259,7 @@
     }
   ],
   "note": {
-    "en": "Alpha applications are open. The editor is not yet available for public download. Planned features and release scope depend on testing; dates are not fixed.",
-    "pl": "Zapisy do Alpha są otwarte. Edytor nie jest jeszcze dostępny do publicznego pobrania. Planowane funkcje i zakres wydania zależą od testów; nie obiecujemy sztywnych dat."
+    "en": "The current Alpha application status is shown in the form above. The editor is not yet available for public download. Planned features and release scope depend on testing; dates are not fixed.",
+    "pl": "Aktualny status zgłoszeń do Alpha znajduje się w formularzu powyżej. Edytor nie jest jeszcze dostępny do publicznego pobrania. Planowane funkcje i zakres wydania zależą od testów; nie obiecujemy sztywnych dat."
   }
 }
