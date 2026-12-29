@@ -15,7 +15,7 @@
 
 ## Edit offline. Keep control.
 
-Your footage stays on your Windows PC. Cut, mix and add animated text without uploading video files to a server. Local editing in the internal Alpha does not require a mandatory account or subscription. CutBold uses a Rust-powered engine; wider hardware and stability testing is still in progress.
+Your footage stays on your Windows PC. Cut, mix and add animated text without uploading video files to a server. Local editing in the internal Alpha does not require a mandatory account or subscription. The pricing model for the full release will be announced after Alpha. CutBold uses a Rust-powered engine; wider hardware and stability testing is still in progress.
 
 ## Why I'm building CutBold
 
