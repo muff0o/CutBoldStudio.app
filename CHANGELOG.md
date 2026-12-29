@@ -4,11 +4,12 @@ These notes describe progress in internal alpha builds, not public releases.
 
 ## 29 December 2026
 
-[Editing the trailer and preparing for closed alpha testing](DEVLOG_2026-12-29.md)
+[Editing the trailer and opening Alpha applications](DEVLOG_2026-12-29.md)
 
 - Tested an edit with real screen recordings and a 1440p60 export.
 - Fixed a rounding error that could prevent placing the last frame of a video.
-- Added a frame counter and simpler mixer controls for the next internal build.
+- Added a frame counter, direct title editing, cinematic text animation, source trim handles and simpler controls in the development candidate. Focused tests passed; the next native build and full validation are still pending.
+- Published the new official website and opened [Alpha applications](https://cutboldstudio.pages.dev/#join-alpha). The editor is not available for public download yet.
 
 ## 27 December 2026
 
