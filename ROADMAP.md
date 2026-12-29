@@ -2,7 +2,11 @@
 
 CutBold Studio is a Rust-powered, offline-first video editor for Windows. These are development priorities, not release dates or promises that every feature is already available.
 
-## Now — Completing the core editor
+## Now — Alpha applications are open
+- [Apply for Windows Alpha testing](https://cutboldstudio.pages.dev/#join-alpha). Selected testers will receive a download link and access key by email; free testing lasts 72 hours from first activation and may be extended.
+- The current internal QA07 build has passed a native smoke test and 1440p60 export. Distribution still depends on wider native testing and release readiness. New title editing, cinematic text animation, frame counting and easier trimming/mixer controls are in development and not yet confirmed in a new EXE.
+
+## Completing the core editor
 - Complete precise timeline editing, independent tracks, linked audio/video and predictable project recovery.
 - Verify every available editing feature, including how it interacts with other functions. Finish local media-tool setup and caption model instructions.
 - Test preview playback, seeking, audio and export on different Windows hardware, including longer projects.
@@ -21,10 +25,10 @@ CutBold Studio is a Rust-powered, offline-first video editor for Windows. These 
 - Test longer videos, phone footage, native 4K and 60 fps on a wider range of Windows hardware.
 - Improve local export for long-form YouTube videos and vertical Shorts, with dependable quality and audio sync.
 
-## Before closed or public alpha
+## Before distributing the Alpha build
 - Complete stability, privacy and distribution checks.
 - Prepare an installer and a clean offline setup, including local caption model support.
-- Invite early testers when the build is ready, collect feedback and fix the most important issues before a wider release.
+- Review applications and invite selected testers when the build is ready, collect feedback and fix the most important issues before a wider release.
 
 ## Later
 - More interface customisation and editing tools.
