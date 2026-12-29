@@ -18,6 +18,9 @@ CutBold Studio is a Rust-powered, offline-first video editor for Windows. These 
 - Transition duration adjustment, playback restart, safer project recovery and a clearer workspace.
 - Internal desktop build validation including real editing, recoverable autosave, keyframe continuity, audio and MP4 export.
 
+## Prototype / Lab — Smart Edit
+- Early, limited prototype. Expand useful editing operations, editable plans and predictable undo; validate the workflow before making it available to Alpha testers. Not a finished Alpha feature.
+
 ## Prototype / Lab — Smart Reframe
 - Separate, local selected-region tracking prototype for vertical reframing, demonstrated on procedural test footage. Not integrated into the editor.
 
