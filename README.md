@@ -29,7 +29,7 @@ I'm making this on my own and learning as I go. CutBold is still in development,
 
 - **942 automated checks passed** in an earlier internal Windows build across Rust, desktop backend, integration and UI checks.
 - **4K source reverse preview: 1.17 → 59.83 fps.** Measured on the development PC in a 640 × 360 preview, not full-resolution 4K playback or export; hardware and project dependent.
-- **Smart Edit:** review proposed changes before applying them. In the demonstrated five-clip colour-look batch, one undo restores the previous look.
+- **Smart Edit (prototype / Lab):** an early experiment in reviewing proposed changes before applying them. A limited five-clip colour-look demonstration exists; the wider workflow is incomplete and unverified.
 
 [Read the measurement and development notes](DEVLOG_2026-12-27.md).
 
@@ -41,17 +41,17 @@ I'm making this on my own and learning as I go. CutBold is still in development,
 
 The internal Windows alpha supports multi-track editing, local Full HD MP4 export, and initial offline caption functionality with an installed speech model under ongoing validation. Drag clips onto the timeline, create layers automatically, move and scale objects in the preview, and adjust transitions directly on the timeline.
 
-### Smart Edit
+### Prototype / Lab — Smart Edit
 
-**In Alpha (internal)**
+**Early, limited prototype; not a finished or validated Alpha feature.**
 
 ![Smart Edit showing the proposed changes before applying them](assets/smart-plan.png)
 
-*Review the plan before changing the timeline.*
+*Early prototype of a proposed editing plan.*
 
 ![Smart Edit confirmation for five clips](assets/smart-result.png)
 
-*Moody Noir applied to five clips. One undo restores the previous look.*
+*Limited five-clip Moody Noir demonstration. Reliability, editing coverage and undo still need thorough validation.*
 
 ### Color and transitions
 
