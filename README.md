@@ -9,17 +9,21 @@
 
 ## Alpha sign-ups are now open!
 
-**One second. 60 frames. Your rules.** Meet CutBold Studio in the official Alpha trailer.
+[![Watch the official CutBold Studio Alpha trailer](https://i.ytimg.com/vi/p4iV-BkP3B8/maxresdefault.jpg)](https://www.youtube.com/watch?v=p4iV-BkP3B8)
 
-[![Watch the official CutBold Studio Alpha trailer](https://i.ytimg.com/vi/p4iV-BkP3B8/hqdefault.jpg)](https://www.youtube.com/watch?v=p4iV-BkP3B8)
+[Watch the trailer on YouTube](https://www.youtube.com/watch?v=p4iV-BkP3B8)
 
-[Watch the trailer on YouTube](https://www.youtube.com/watch?v=p4iV-BkP3B8) · **[Apply for free Windows Alpha testing](https://cutboldstudio.pages.dev/#join-alpha)**
+### Hey everyone!
 
-I'm inviting first-time editors and experienced creators to help test CutBold Studio. Your feedback, bug reports and feature ideas will help shape the editor. I'm aiming for the end of January 2027, but this is a target, not a confirmed release date.
+After months of hard work, a big day has finally arrived for me! I’d like to invite you to sign up for the free alpha version. You’ll be getting the most polished application I’m capable of building. I’m looking for your feedback, reports on any crashes (though I hope there won’t be any!), and suggestions for new features!
 
-Invitations will be sent in small batches when the build is ready. Selected testers will receive a download link and access key by email. The free 72-hour test period starts with the first activation and may be extended. Applying does not guarantee an invitation; the editor is not yet available for public download. Please keep personal details out of GitHub issues.
+You can sign up on the website - [https://cutboldstudio.pages.dev/](https://cutboldstudio.pages.dev/#join-alpha)
 
-[Read the announcement on Patreon](https://www.patreon.com/CutBoldStudio/posts/alpha-sign-ups-179775880).
+Thanks in advance for any help—simply signing up for the alpha and sharing your thoughts is a huge contribution! When will it go live? I’m not sure yet; there are still a few features I’m working on whenever I have a spare moment. I’m aiming to have it ready by the end of January, but I can’t make any promises.
+
+**Big shout-out to you all!**
+
+(this is still an alpha version)
 
 ## Edit offline. Keep control.
 
