@@ -6,6 +6,7 @@
 <p align="center">Edit on your terms.</p>
 <p align="center">Offline video editor for Windows | In development</p>
 <p align="center"><a href="https://cutboldstudio.pages.dev/">Official website & interactive preview</a></p>
+<p align="center"><a href="https://github.com/muff0o/CutBoldStudio.app/discussions">Community & development updates</a> · <a href="https://github.com/muff0o/CutBoldStudio.app/discussions/2">Share your ideas</a></p>
 
 ## Alpha sign-ups are now open!
 
@@ -87,6 +88,8 @@ I'm experimenting with local, motion-based framing of a user-selected region for
 
 I'm testing local Whisper recognition in Polish and English, including custom vocabulary, word timing and captions that follow the edited timeline. The language model runs on the user's computer. Quality and workflow validation are still in progress.
 
+**Latest lab update (December 30):** I'm planning to switch to TinyASR after comparing it with Whisper Base on real Polish and English speech. Native Windows integration and workflow validation are still pending. [Read the test update](https://github.com/muff0o/CutBoldStudio.app/discussions/3).
+
 ### Current status and planned work
 
 An earlier internal Windows build passed 942 automated test checks across the Rust workspace, desktop backend, variable-frame-rate integrations and UI. In a real 640 × 360 desktop preview on my development PC, reverse playback improved from 2.00 to 60.00 fps with 1080p footage, and from 1.17 to 59.83 fps with 4K footage. Source Monitor, freeze and flip, reverse, range export and the audio mixer have also been tested in the packaged app. Automatic quality, proxy preparation, transitions and wider hardware validation still need work. There is no public download or announced release date yet. The QA07 recording build passed a native smoke test and 1440p60 export. New title editing, cinematic text animations, frame counting and easier trimming and mixer controls are in development and still require validation in the next native build.
@@ -107,6 +110,6 @@ The source code is private for now. This repository is for development updates a
 
 ## Contact
 
-Contact [@CutBoldStudio on X](https://x.com/CutBoldStudio). For feedback, use [GitHub Issues](https://github.com/muff0o/CutBoldStudio.app/issues) and please keep personal information private.
+Contact [@CutBoldStudio on X](https://x.com/CutBoldStudio). For feedback and questions, use [GitHub Discussions](https://github.com/muff0o/CutBoldStudio.app/discussions). Report reproducible non-security bugs in [GitHub Issues](https://github.com/muff0o/CutBoldStudio.app/issues). Please keep personal information private.
 
 Copyright 2026 CutBold Studio. All rights reserved.
