@@ -3,8 +3,8 @@
 CutBold Studio is a solo project in active development. I'd love to hear what makes editing easier or harder for you.
 
 - [Apply to test the Windows Alpha](https://cutboldstudio.pages.dev/#join-alpha) using the private application form on the official website. Selected testers will be invited by email; please do not post personal details in public issues.
-- Share an editing workflow or feature idea in [Issues](https://github.com/muff0o/CutBoldStudio.app/issues).
-- If you have access to a test build, report reproducible bugs with steps, expected behaviour and basic system details.
+- Share an editing workflow, question or feature idea in [Discussions](https://github.com/muff0o/CutBoldStudio.app/discussions), including the [feature ideas thread](https://github.com/muff0o/CutBoldStudio.app/discussions/2).
+- If you have access to a test build, report reproducible bugs in [Issues](https://github.com/muff0o/CutBoldStudio.app/issues) with steps, expected behaviour and basic system details.
 - Check existing reports before opening a new one.
 - Please keep feedback constructive and respectful.
 
